@@ -1,4 +1,8 @@
 # Approximaster Studios 2004
+<img width="1524" height="158" alt="image" src="https://github.com/user-attachments/assets/685ca610-1ef6-4d74-97b3-8e119c8959a9" />
+
+(크리스탈 BI)
+
 <img width="1918" height="141" alt="image" src="https://github.com/user-attachments/assets/8252ada6-81e7-44ce-8834-fc4cc828d56f" />
 
 (컬러풀 BI)
